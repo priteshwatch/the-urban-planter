@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Urban Planter | St. Petersburg, FL</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f9f7f4;
+        }
+        header {
+            background: linear-gradient(135deg, #2d5016 0%, #4a7c23 100%);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            font-weight: 300;
+            letter-spacing: 2px;
+        }
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        .contact-card {
+            background: white;
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            margin-bottom: 2rem;
+        }
+        .contact-card h2 {
+            color: #2d5016;
+            margin-bottom: 1.5rem;
+            font-weight: 400;
+        }
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+        .contact-item strong {
+            min-width: 100px;
+            color: #555;
+        }
+        .contact-item a {
+            color: #4a7c23;
+            text-decoration: none;
+        }
+        .contact-item a:hover {
+            text-decoration: underline;
+        }
+        .hours-card {
+            background: white;
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            margin-bottom: 2rem;
+        }
+        .hours-card h2 {
+            color: #2d5016;
+            margin-bottom: 1.5rem;
+            font-weight: 400;
+        }
+        .hours-table {
+            width: 100%;
+        }
+        .hours-table tr {
+            border-bottom: 1px solid #eee;
+        }
+        .hours-table tr:last-child {
+            border-bottom: none;
+        }
+        .hours-table td {
+            padding: 0.75rem 0;
+        }
+        .hours-table td:first-child {
+            font-weight: 500;
+        }
+        .hours-table td:last-child {
+            text-align: right;
+            color: #666;
+        }
+        .review-card {
+            background: white;
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+        .review-card h2 {
+            color: #2d5016;
+            margin-bottom: 1rem;
+            font-weight: 400;
+        }
+        .stars {
+            color: #f4b41a;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        .review-text {
+            font-style: italic;
+            color: #555;
+            font-size: 1.1rem;
+        }
+        .review-author {
+            margin-top: 1rem;
+            color: #888;
+            font-size: 0.9rem;
+        }
+        .services {
+            background: white;
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            margin-bottom: 2rem;
+        }
+        .services h2 {
+            color: #2d5016;
+            margin-bottom: 1.5rem;
+            font-weight: 400;
+        }
+        .services ul {
+            list-style: none;
+        }
+        .services li {
+            padding: 0.5rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+        .services li::before {
+            content: "🌱";
+            position: absolute;
+            left: 0;
+        }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #888;
+            font-size: 0.9rem;
+        }
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 1.8rem;
+            }
+            .container {
+                padding: 1rem;
+            }
+            .contact-item {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .contact-item strong {
+                margin-bottom: 0.25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>The Urban Planter</h1>
+        <p>Fresh Flowers & Plants in St. Petersburg</p>
+    </header>
+    
+    <div class="container">
+        <div class="contact-card">
+            <h2>Contact Us</h2>
+            <div class="contact-item">
+                <strong>Address:</strong>
+                <span>511 12th Ave N, St. Petersburg, FL 33701</span>
+            </div>
+            <div class="contact-item">
+                <strong>Phone:</strong>
+                <a href="tel:8139511264">(813) 951-1264</a>
+            </div>
+            <div class="contact-item">
+                <strong>Email:</strong>
+                <a href="mailto:info@theurbanplanter.com">info@theurbanplanter.com</a>
+            </div>
+        </div>
+        
+        <div class="services">
+            <h2>Our Services</h2>
+            <ul>
+                <li>Fresh flower arrangements</li>
+                <li>Live plants & succulents</li>
+                <li>Event & wedding florals</li>
+                <li>Corporate floral design</li>
+                <li>Delivery available</li>
+                <li>Custom arrangements</li>
+            </ul>
+        </div>
+        
+        <div class="hours-card">
+            <h2>Business Hours</h2>
+            <table class="hours-table">
+                <tr>
+                    <td>Monday</td>
+                    <td>8:00 AM - 6:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Tuesday</td>
+                    <td>8:00 AM - 6:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Wednesday</td>
+                    <td>8:00 AM - 6:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Thursday</td>
+                    <td>8:00 AM - 6:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Friday</td>
+                    <td>8:00 AM - 6:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Saturday</td>
+                    <td>9:00 AM - 5:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Sunday</td>
+                    <td>Closed</td>
+                </tr>
+            </table>
+        </div>
+        
+        <div class="review-card">
+            <h2>What Our Customers Say</h2>
+            <div class="stars">★★★★★</div>
+            <p class="review-text">"Very responsive, quick to complete work and very reasonable pricing. Would use again."</p>
+            <p class="review-author">— David Dunkel</p>
+        </div>
+    </div>
+    
+    <footer>
+        <p>&copy; 2026 The Urban Planter. All rights reserved.</p>
+    </footer>
+</body>
+</html>
